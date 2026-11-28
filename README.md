@@ -13,3 +13,6 @@ example a low packet error rate does not guarantee stable robot control, and hig
 if perception updates arrive too late. 
 
 In _embodied AI systems_, the communication failures and delays can directly propagate into _incorrect and unsafe physical behavior_.
+
+Therefore, embodied AI 6G systems must jointly optimize communication, computation, and control within the PCA (Perceive Communication & Action) closed loop.
+Today, sensing is added as well.
