@@ -16,3 +16,18 @@ In _embodied AI systems_, the communication failures and delays can directly pro
 
 Therefore, embodied AI 6G systems must jointly optimize communication, computation, and control within the PCA (Perceive Communication & Action) closed loop.
 Today, sensing is added as well.
+
+### Simulation, Benchmarking and Validation Gaps
+
+The progress in embodied AI-native 6G is also hindered by the lack of realistic and unified evaluation environments.
+Existing/legacy tools or alogorithms rarely combine wireless channel modeling, network protocols, physical dynamics, 
+human interaction, and edge intelligence within a single experimental framework. As a result, simulation-to-real 
+transfer remains weak, especially in rare and safety-critical operating conditions. In addition, there is still no 
+widely accepted _benchmark suite_ that jointly evaluates task accuracy, communication reliability, latency, energy 
+consumption, and safety-security. 
+
+Today, this gap makes system-level comparisons difficult and slows down reproducible research. Thus, addressing it will 
+require _unified digital twin-based platforms_, _cross-domain simulators_, and _evaluation metrics_ tailored to PCA-driven 
+embodied systems.
+
+> KDDI research assumptions for practical AI Development report is added in this repo for reference.
