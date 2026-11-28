@@ -31,3 +31,6 @@ require _unified digital twin-based platforms_, _cross-domain simulators_, and _
 embodied systems.
 
 > KDDI research assumptions for practical AI Development report is added in this repo for reference.
+> AI Propagation Technology Powering the "RAN Digital Twin".
+
+
